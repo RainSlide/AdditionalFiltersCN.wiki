@@ -17,5 +17,5 @@ The same points:
 * promoting a relatively fixed service, not showing seemingly random pics or links provided by an advertisement intermediary like DoubleClick (There's no DoubleClick anymore. It's now Google Ads, Google Marketing Platform, and Google Ad Manager. Should we say Goodbye to DoubleClick?).
 
 The differences:
-* House Advertisement is judged by both ad source and ad target, Premium Content Promotion is judged only by its target.
-* House Advertisement is about promotion, while Premium Content Promotion is about profit.
+* House Advertisement is judged by both ad **source** and ad **target**, Premium Content Promotion is judged only by its **target**.
+* House Advertisement is about **promotion**, while Premium Content Promotion is about **profit**.
