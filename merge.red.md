@@ -1,1 +1,1 @@
-merge.red is a simple rule merger written in [Red](https://red-lang.org). It can detect existing files and avoid some overriding, remove original headers in the rules and add the new one, and merge the rules.
+[merge.red](https://github.com/Crystal-RainSlide/AdditionalFiltersCN/blob/master/merge.red) is a simple rule merger written in [Red](https://red-lang.org). It can detect existing files and avoid some overriding, remove original headers in the rules and add the new one, and merge the rules.
